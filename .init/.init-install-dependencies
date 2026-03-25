@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/home/kavia/workspace/code-generation/unified-outage-management-platform-98-107/smart_outage_frontend"
+}
